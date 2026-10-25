@@ -22,22 +22,10 @@
   <img src="https://raw.githubusercontent.com/caesar280/quickfill/main/docs/screenshots/quickfill-demo.gif" alt="quickfill 一键填充演示" width="760" />
 </a>
 
-### xiaoliu-supply-station
-
-手机优先的互动静态站，包含随机抽取、阶段解锁、夜间模式和日期倒计时。使用原生 HTML、CSS 与 JavaScript 实现，无后端和构建步骤。
-
-`HTML` · `CSS` · `JavaScript` · `GitHub Pages`
-
-[在线访问](https://caesar280.github.io/xiaoliu-supply-station/) · [源码](https://github.com/caesar280/xiaoliu-supply-station)
-
-<a href="https://caesar280.github.io/xiaoliu-supply-station/">
-  <img src="https://raw.githubusercontent.com/caesar280/xiaoliu-supply-station/main/docs/preview-mobile.png" alt="小刘补给站手机端预览" width="260" />
-</a>
-
 ## 工具
 
 `JavaScript` · `Python` · `HTML / CSS` · `Tampermonkey` · `Photoshop` · `Lightroom`
 
 ## 联系
 
-项目问题与建议请通过对应仓库的 GitHub Issues 交流。
+项目问题与建议请通过项目仓库的 GitHub Issues 交流。
