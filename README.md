@@ -16,7 +16,7 @@
 
 `JavaScript` · `Python` · `Tampermonkey`
 
-[源码](https://github.com/caesar280/quickfill) · [v3.0.0 Release](https://github.com/caesar280/quickfill/releases/tag/v3.0.0)
+[源码](https://github.com/caesar280/quickfill) · [Latest release](https://github.com/caesar280/quickfill/releases/latest)
 
 <a href="https://github.com/caesar280/quickfill">
   <img src="https://raw.githubusercontent.com/caesar280/quickfill/main/docs/screenshots/quickfill-demo.gif" alt="quickfill 一键填充演示" width="760" />
