@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="聆阳：摄影、内容与网页工具" width="100%" />
+  <img src="./assets/profile-banner.jpg" alt="聆阳：摄影、内容与网页工具" width="100%" />
 </p>
 
 ## 聆阳
