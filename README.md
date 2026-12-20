@@ -4,7 +4,7 @@
 
 ## 聆阳
 
-摄影、内容与 Web 工具。大连工业大学 2027 届，视觉中国（500px）创意类签约摄影师。
+摄影、内容与 Web 工具。大连工业大学 2027 届，视觉中国（500px）创意类签约摄影师，摄影主页：[500px · linyangfoto](https://500px.com.cn/p/linyangfoto?type=brand&theme=light)。
 
 平时使用 JavaScript、Python 和 AI 工具开发网页与自动化项目，关注从需求梳理到上线交付的完整过程。
 
